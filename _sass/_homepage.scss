@@ -312,7 +312,8 @@ body.publications-page-body footer.fixed-bottom {
   line-height: 1.55;
 }
 
-.publications ol.bibliography .author > em {
+.publications ol.bibliography .author > em,
+.publications ol.bibliography .author > span.more-authors > em {
   color: var(--home-ink);
   font-style: normal;
   font-weight: 600;
